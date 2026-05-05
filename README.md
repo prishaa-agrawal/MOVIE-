@@ -1,11 +1,11 @@
-# 🎬 Movie Recommender System
+# Movie Recommender System
 
 A machine learning project that implements multiple movie recommendation algorithms using the MovieLens dataset. This system demonstrates both **Content-Based Filtering** and **Collaborative Filtering** approaches, along with a hybrid recommendation strategy.
 
 ![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Features](#features)
 - [Installation](#installation)
@@ -17,7 +17,7 @@ A machine learning project that implements multiple movie recommendation algorit
 - [Contributing](#contributing)
 - [License](#license)
 
-## ✨ Features
+## Features
 
 - **Content-Based Filtering**: Recommends movies similar to a given movie based on genres
 - **Collaborative Filtering**: Uses Matrix Factorization (SVD) to predict user preferences
@@ -25,7 +25,7 @@ A machine learning project that implements multiple movie recommendation algorit
 - **Popular Movies**: Shows trending movies based on ratings
 - **User Analysis**: Displays user's top-rated movies and preferences
 
-## 🚀 Installation
+## Installation
 
 ### Prerequisites
 
@@ -62,7 +62,7 @@ A machine learning project that implements multiple movie recommendation algorit
    - Sample data files are included for quick testing
    - These contain 50 movies and 100 ratings for demonstration purposes
 
-## 💻 Usage
+## Usage
 
 ### Basic Usage
 
@@ -105,7 +105,7 @@ popular = recommender.popular_movies(top_n=10, min_ratings=100)
 print(popular)
 ```
 
-## 🧠 How It Works
+## How It Works
 
 ### 1. Content-Based Filtering
 
@@ -137,7 +137,7 @@ Combines both methods by:
 
 **Best for**: Most accurate and diverse recommendations
 
-## 📊 Dataset
+## Dataset
 
 This project uses the **MovieLens Latest Small Dataset** which contains:
 
@@ -149,7 +149,7 @@ This project uses the **MovieLens Latest Small Dataset** which contains:
 
 **Source**: [GroupLens Research](https://grouplens.org/datasets/movielens/)
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 movie-recommender/
@@ -166,7 +166,7 @@ movie-recommender/
     └── custom_demo.py
 ```
 
-## 📝 Examples
+## Examples
 
 ### Example Output
 
@@ -200,7 +200,7 @@ Content-Based Recommendations for: Toy Story (1995)
 ...
 ```
 
-## 🔧 Customization
+## Customization
 
 You can customize the recommender by modifying parameters:
 
@@ -219,31 +219,6 @@ recommender.hybrid_recommendations(
 )
 ```
 
-## 🤝 Contributing
 
-Contributions are welcome! Here are some ways you can contribute:
 
-1. Add more recommendation algorithms (e.g., deep learning-based)
-2. Implement evaluation metrics (RMSE, Precision@K, etc.)
-3. Add a web interface using Flask/Streamlit
-4. Improve documentation
-5. Add unit tests
 
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 🙏 Acknowledgments
-
-- **GroupLens Research** for providing the MovieLens dataset
-- **scikit-learn** and **scipy** communities for excellent ML libraries
-
-## 📧 Contact
-
-Your Name - your.email@example.com
-
-Project Link: [https://github.com/yourusername/movie-recommender](https://github.com/yourusername/movie-recommender)
-
----
-
-⭐ If you found this project helpful, please consider giving it a star!
